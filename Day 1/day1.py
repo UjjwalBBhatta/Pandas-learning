@@ -7,3 +7,10 @@ print(df.columns)
 print(df.info())
 print(df.describe())
 df.to_csv("Titanic_copy.csv", index=False)
+
+head= df.head(10)
+tail = df.tail(10)
+print(head)
+print(tail)
+
+
